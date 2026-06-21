@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Father's Day Papa ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Fredoka:wght@300;400;600&family=Caveat:wght@400;700&family=Pacifico&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== SECTION 1: HERO ========== -->
+  <section id="hero" class="hero-section">
+
+    <!-- Ambient particle layer -->
+    <div class="ambient-sparkles" id="ambientSparkles"></div>
+
+    <!-- Animated background layer -->
+    <div class="bg-layer" id="bgLayer"></div>
+
+    <!-- Floating clouds -->
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+
+    <!-- Hero center content -->
+    <div class="hero-center" id="heroCenter">
+      <!-- Main flower with advanced glow -->
+      <div class="main-flower-wrap" id="mainFlowerWrap">
+        <!-- Aurora glow effect -->
+        <div class="aurora-glow"></div>
+
+        <svg class="main-flower" id="mainFlower" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="petalGradient">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="1.5" />
+            </filter>
+            <radialGradient id="centerGradient" cx="40%" cy="40%">
+              <stop offset="0%" style="stop-color:#FFFACD;stop-opacity:1" />
+              <stop offset="60%" style="stop-color:#FFD700;stop-opacity:0.9" />
+              <stop offset="100%" style="stop-color:#FFA500;stop-opacity:0.7" />
+            </radialGradient>
+          </defs>
+
+          <!-- Outer glow halo -->
+          <circle class="flower-glow-halo" cx="100" cy="100" r="75" fill="none" stroke="rgba(255,183,197,0.15)" stroke-width="2" />
+
+          <!-- Petals: multi-layer for depth -->
+          <g class="petals-group-back" opacity="0.4">
+            <ellipse cx="100" cy="55" rx="14" ry="32" fill="#e8a8d8" transform="rotate(0 100 100)" />
+            <ellipse cx="100" cy="55" rx="14" ry="32" fill="#C8A2C8" transform="rotate(45 100 100)" />
+            <ellipse cx="100" cy="55" rx="14" ry="32" fill="#FFB7C5" transform="rotate(90 100 100)" />
+            <ellipse cx="100" cy="55" rx="14" ry="32" fill="#e8a8d8" transform="rotate(135 100 100)" />
+            <ellipse cx="100" cy="55" rx="14" ry="32" fill="#C8A2C8" transform="rotate(180 100 100)" />
+            <ellipse cx="100" cy="55" rx="14" ry="32" fill="#FFB7C5" transform="rotate(225 100 100)" />
+            <ellipse cx="100" cy="55" rx="14" ry="32" fill="#e8a8d8" transform="rotate(270 100 100)" />
+            <ellipse cx="100" cy="55" rx="14" ry="32" fill="#C8A2C8" transform="rotate(315 100 100)" />
+          </g>
+
+          <g class="petals-group" id="petalsGroup">
+            <ellipse class="petal" cx="100" cy="65" rx="15" ry="35" fill="#FFB7C5" opacity="0.95" transform="rotate(0 100 100)" />
+            <ellipse class="petal" cx="100" cy="65" rx="15" ry="35" fill="#e8a8d8" opacity="0.95" transform="rotate(45 100 100)" />
+            <ellipse class="petal" cx="100" cy="65" rx="15" ry="35" fill="#C8A2C8" opacity="0.95" transform="rotate(90 100 100)" />
+            <ellipse class="petal" cx="100" cy="65" rx="15" ry="35" fill="#FFB7C5" opacity="0.95" transform="rotate(135 100 100)" />
+            <ellipse class="petal" cx="100" cy="65" rx="15" ry="35" fill="#e8a8d8" opacity="0.95" transform="rotate(180 100 100)" />
+            <ellipse class="petal" cx="100" cy="65" rx="15" ry="35" fill="#C8A2C8" opacity="0.95" transform="rotate(225 100 100)" />
+            <ellipse class="petal" cx="100" cy="65" rx="15" ry="35" fill="#FFB7C5" opacity="0.95" transform="rotate(270 100 100)" />
+            <ellipse class="petal" cx="100" cy="65" rx="15" ry="35" fill="#e8a8d8" opacity="0.95" transform="rotate(315 100 100)" />
+          </g>
+
+          <!-- Front petal layer for extra dimension -->
+          <g class="petals-group-front" opacity="0.6">
+            <ellipse cx="100" cy="70" rx="13" ry="30" fill="#FFB7C5" transform="rotate(22.5 100 100)" />
+            <ellipse cx="100" cy="70" rx="13" ry="30" fill="#C8A2C8" transform="rotate(67.5 100 100)" />
+            <ellipse cx="100" cy="70" rx="13" ry="30" fill="#e8a8d8" transform="rotate(112.5 100 100)" />
+            <ellipse cx="100" cy="70" rx="13" ry="30" fill="#FFB7C5" transform="rotate(157.5 100 100)" />
+            <ellipse cx="100" cy="70" rx="13" ry="30" fill="#C8A2C8" transform="rotate(202.5 100 100)" />
+            <ellipse cx="100" cy="70" rx="13" ry="30" fill="#e8a8d8" transform="rotate(247.5 100 100)" />
+            <ellipse cx="100" cy="70" rx="13" ry="30" fill="#FFB7C5" transform="rotate(292.5 100 100)" />
+            <ellipse cx="100" cy="70" rx="13" ry="30" fill="#C8A2C8" transform="rotate(337.5 100 100)" />
+          </g>
+
+          <!-- Petal veins for detail -->
+          <g class="petal-veins" opacity="0.3">
+            <line x1="100" y1="100" x2="100" y2="38" stroke="#d4638f" stroke-width="0.8" />
+            <line x1="100" y1="100" x2="141.4" y2="58.6" stroke="#d4638f" stroke-width="0.8" />
+            <line x1="100" y1="100" x2="162" y2="100" stroke="#d4638f" stroke-width="0.8" />
+            <line x1="100" y1="100" x2="141.4" y2="141.4" stroke="#d4638f" stroke-width="0.8" />
+            <line x1="100" y1="100" x2="100" y2="162" stroke="#d4638f" stroke-width="0.8" />
+            <line x1="100" y1="100" x2="58.6" y2="141.4" stroke="#d4638f" stroke-width="0.8" />
+            <line x1="100" y1="100" x2="38" y2="100" stroke="#d4638f" stroke-width="0.8" />
+            <line x1="100" y1="100" x2="58.6" y2="58.6" stroke="#d4638f" stroke-width="0.8" />
+          </g>
+
+          <!-- Center circle with gradient -->
+          <circle class="flower-center" cx="100" cy="100" r="24" fill="url(#centerGradient)" stroke="#FFB7C5" stroke-width="2" />
+          <circle cx="100" cy="100" r="16" fill="#FFFACD" opacity="0.85" />
+          <circle class="center-pulse" cx="100" cy="100" r="8" fill="#FFD700" opacity="0.9" />
+        </svg>
+
+        <!-- Ripple rings -->
+        <div class="ripple r1"></div>
+        <div class="ripple r2"></div>
+        <div class="ripple r3"></div>
+      </div>
+
+      <p class="click-hint" id="clickHint">Click the flower, Papa ❤️</p>
+
+      <!-- Post-click message (hidden initially) -->
+      <div class="hero-message" id="heroMessage">
+        <h1 class="typewriter" id="heroTitle"></h1>
+      </div>
+    </div>
+
+    <!-- Scroll arrow (appears after hero message) -->
+    <div class="scroll-arrow" id="scrollArrow">
+      <span>↓ Enter the Garden</span>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 2: MEMORY GARDEN ========== -->
+  <section id="garden" class="garden-section">
+    <!-- Decorative ribbons and elements -->
+    <div class="garden-decoration ribbon-top"></div>
+
+    <div class="garden-header">
+      <h2 class="garden-title">A Garden of Memories</h2>
+      <p class="garden-subtitle">Each flower holds a piece of my heart, Papa</p>
+      <div class="decorative-line"></div>
+    </div>
+
+    <!-- Vines & buds container -->
+    <div class="vines-container" id="vinesContainer">
+
+      <!-- Bud 1: Rose -->
+      <div class="vine-wrap">
+        <div class="vine-line"></div>
+        <div class="flower-bud rose-bud" id="bud1" data-index="1" data-flower="rose" onclick="openBud(1)">
+          <div class="bud-petals">
+            <div class="bud-petal bp1"></div>
+            <div class="bud-petal bp2"></div>
+            <div class="bud-petal bp3"></div>
+            <div class="bud-petal bp4"></div>
+            <div class="bud-petal bp5"></div>
+          </div>
+          <div class="bud-center">1</div>
+          <div class="bud-aura"></div>
+        </div>
+      </div>
+
+      <!-- Bud 2: Tulip -->
+      <div class="vine-wrap">
+        <div class="vine-line"></div>
+        <div class="flower-bud tulip-bud" id="bud2" data-index="2" data-flower="tulip" onclick="openBud(2)">
+          <div class="bud-petals">
+            <div class="bud-petal bp1"></div>
+            <div class="bud-petal bp2"></div>
+            <div class="bud-petal bp3"></div>
+            <div class="bud-petal bp4"></div>
+            <div class="bud-petal bp5"></div>
+          </div>
+          <div class="bud-center">2</div>
+          <div class="bud-aura"></div>
+        </div>
+      </div>
+
+      <!-- Bud 3: Orchid -->
+      <div class="vine-wrap">
+        <div class="vine-line"></div>
+        <div class="flower-bud orchid-bud" id="bud3" data-index="3" data-flower="orchid" onclick="openBud(3)">
+          <div class="bud-petals">
+            <div class="bud-petal bp1"></div>
+            <div class="bud-petal bp2"></div>
+            <div class="bud-petal bp3"></div>
+            <div class="bud-petal bp4"></div>
+            <div class="bud-petal bp5"></div>
+          </div>
+          <div class="bud-center">3</div>
+          <div class="bud-aura"></div>
+        </div>
+      </div>
+
+      <!-- Bud 4: Sunflower -->
+      <div class="vine-wrap">
+        <div class="vine-line"></div>
+        <div class="flower-bud sunflower-bud" id="bud4" data-index="4" data-flower="sunflower" onclick="openBud(4)">
+          <div class="bud-petals">
+            <div class="bud-petal bp1"></div>
+            <div class="bud-petal bp2"></div>
+            <div class="bud-petal bp3"></div>
+            <div class="bud-petal bp4"></div>
+            <div class="bud-petal bp5"></div>
+          </div>
+          <div class="bud-center">4</div>
+          <div class="bud-aura"></div>
+        </div>
+      </div>
+
+      <!-- Bud 5: Peony -->
+      <div class="vine-wrap">
+        <div class="vine-line"></div>
+        <div class="flower-bud peony-bud" id="bud5" data-index="5" data-flower="peony" onclick="openBud(5)">
+          <div class="bud-petals">
+            <div class="bud-petal bp1"></div>
+            <div class="bud-petal bp2"></div>
+            <div class="bud-petal bp3"></div>
+            <div class="bud-petal bp4"></div>
+            <div class="bud-petal bp5"></div>
+          </div>
+          <div class="bud-center">5</div>
+          <div class="bud-aura"></div>
+        </div>
+      </div>
+
+      <!-- Bud 6: Daisy -->
+      <div class="vine-wrap">
+        <div class="vine-line"></div>
+        <div class="flower-bud daisy-bud" id="bud6" data-index="6" data-flower="daisy" onclick="openBud(6)">
+          <div class="bud-petals">
+            <div class="bud-petal bp1"></div>
+            <div class="bud-petal bp2"></div>
+            <div class="bud-petal bp3"></div>
+            <div class="bud-petal bp4"></div>
+            <div class="bud-petal bp5"></div>
+          </div>
+          <div class="bud-center">6</div>
+          <div class="bud-aura"></div>
+        </div>
+      </div>
+
+    </div><!-- /vines-container -->
+
+    <!-- Progress hint -->
+    <div class="progress-hint" id="progressHint">
+      <span id="progressText">Open all 6 flowers to reveal something special ✨</span>
+    </div>
+  </section>
+
+  <!-- ========== MEMORY MODAL ========== -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+    <div class="memory-card polaroid-card" id="memoryCard" onclick="event.stopPropagation()">
+      <!-- Decorative tape -->
+      <div class="tape-top-left"></div>
+      <div class="tape-top-right"></div>
+
+      <!-- Close button -->
+      <button class="modal-close" onclick="closeModal()">✕</button>
+
+      <!-- Card content with scrapbook styling -->
+      <div class="memory-card-content">
+        <div class="memory-photo-wrap">
+          <img class="memory-photo" id="memoryPhoto" src="" alt="Memory photo" />
+          <div class="memory-photo-placeholder" id="memoryPlaceholder"></div>
+          <!-- Decorative corner elements -->
+          <div class="corner-decoration corner-tl">🌸</div>
+          <div class="corner-decoration corner-tr">✨</div>
+          <div class="corner-decoration corner-bl">💕</div>
+          <div class="corner-decoration corner-br">🌸</div>
+        </div>
+
+        <div class="memory-text-wrap">
+          <!-- Ribbon decoration -->
+          <div class="ribbon-decoration"></div>
+
+          <div class="memory-number" id="memoryNumber"></div>
+          <p class="memory-message" id="memoryMessage"></p>
+
+          <!-- Hand-written style tag -->
+          <div class="to-papa-tag">To Papa with ❤️</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SECTION 3: FINAL SCENE ========== -->
+  <section id="finalScene" class="final-scene" style="display:none;">
+    <!-- Ambient effects -->
+    <div class="constellation-bg"></div>
+    <div class="stars-layer" id="starsLayer"></div>
+    <div class="fireflies-layer" id="firefliesLayer"></div>
+
+    <!-- Moon with enhanced glow -->
+    <div class="moon-container">
+      <div class="moon-glow"></div>
+      <div class="moon-corona"></div>
+    </div>
+
+    <!-- Main content -->
+    <div class="final-content">
+      <div class="poem-wrap">
+        <div class="poem-border-decoration"></div>
+        <p class="poem-text" id="poemText"></p>
+        <div class="poem-border-decoration-bottom"></div>
+      </div>
+
+      <div class="final-footer" id="finalFooter" style="opacity:0;">
+        <p class="final-tagline">Every flower in this garden represents a thank you I could never fully put into words. 🌸</p>
+        <div class="final-sparkle-burst" id="finalSparkle"></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
